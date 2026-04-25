@@ -1,6 +1,10 @@
 # FlowLedger 🚀
 
-1.0.1 • Public • Published 7 days ago
+[![npm version](https://img.shields.io/npm/v/flowledger-dapp.svg)](https://www.npm.im/flowledger-dapp)
+[![npm downloads](https://img.shields.io/npm/dm/flowledger-dapp.svg)](https://www.npm.im/flowledger-dapp)
+[![stacks-echo-kit downloads](https://img.shields.io/npm/dm/stacks-echo-kit.svg?label=stacks-echo-kit%20downloads)](https://www.npm.im/stacks-echo-kit)
+
+1.0.1 • Public • Published on NPM
 
 A lightweight dApp to track daily expenses and income, securely storing transaction summaries on-chain via Stacks.
 
