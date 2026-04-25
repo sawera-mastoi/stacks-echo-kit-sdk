@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowLedger | Stacks Expense Tracker</title>
+    <meta name="description" content="Track your daily expenses and income on the Stacks blockchain securely.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo-container">
+                <img src="public/logo.png" alt="FlowLedger Logo" id="app-logo">
+                <h1>FlowLedger 🚀</h1>
+            </div>
+            <button id="connect-wallet" class="btn-primary">Connect Wallet</button>
+        </header>
+
+        <main>
+            <section class="stats-grid">
+                <div class="stat-card glass" id="balance-card">
+                    <h3>Total Balance</h3>
+                    <p class="amount" id="total-balance">0.00 STX</p>
+                </div>
+                <div class="stat-card glass" id="income-card">
+                    <h3>Income</h3>
+                    <p class="amount positive" id="total-income">0.00 STX</p>
+                </div>
+                <div class="stat-card glass" id="expense-card">
+                    <h3>Expenses</h3>
+                    <p class="amount negative" id="total-expenses">0.00 STX</p>
+                </div>
+            </section>
+
+            <section class="dashboard-content">
+                <div class="chart-container glass">
+                    <h3>Spending Analytics</h3>
+                    <canvas id="analyticsChart"></canvas>
+                </div>
+
+                <div class="actions-container glass">
+                    <h3>Quick Log</h3>
+                    <div class="quick-buttons">
+                        <button class="quick-btn" data-type="expense" data-category="Coffee">☕ Coffee</button>
+                        <button class="quick-btn" data-type="expense" data-category="Lunch">🍱 Lunch</button>
+                        <button class="quick-btn" data-type="income" data-category="Salary">💰 Salary</button>
+                        <button class="quick-btn" data-type="expense" data-category="Rent">🏠 Rent</button>
+                    </div>
+                    
+                    <form id="transaction-form">
+                        <div class="form-group">
+                            <input type="text" id="tx-description" placeholder="Description" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="number" id="tx-amount" placeholder="Amount (STX)" step="0.01" required>
+                        </div>
+                        <select id="tx-type">
+                            <option value="expense">Expense</option>
+                            <option value="income">Income</option>
+                        </select>
+                        <button type="submit" class="btn-submit">Submit On-Chain</button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="history-container glass">
+                <h3>Recent Transactions</h3>
+                <div id="transaction-list">
+                    <p class="placeholder-text">Connect wallet to see transactions...</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Built for Stacks April Builder Challenge • Powering Bitcoin L2</p>
+        </footer>
+    </div>
+
+    <script src="public/flowledger-sdk.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

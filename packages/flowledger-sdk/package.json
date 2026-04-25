@@ -1,0 +1,9 @@
+{
+  "name": "@earnwithalee/flowledger-sdk",
+  "version": "1.0.1",
+  "description": "Internal SDK for FlowLedger smart contract interactions",
+  "main": "index.js",
+  "dependencies": {
+    "stacks-echo-kit": "^1.0.0"
+  }
+}

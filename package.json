@@ -1,0 +1,23 @@
+{
+  "name": "flowledger-dapp",
+  "version": "1.0.1",
+  "description": "A lightweight dApp to track daily expenses and income, securely storing transaction summaries on-chain via Stacks.",
+  "main": "app.js",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "stacks",
+    "web3",
+    "dapp",
+    "ledger",
+    "finance"
+  ],
+  "author": "Alee",
+  "license": "MIT",
+  "dependencies": {
+    "stacks-echo-kit": "^1.0.0",
+    "@earnwithalee/flowledger-sdk": "^1.0.0"
+  }
+}
