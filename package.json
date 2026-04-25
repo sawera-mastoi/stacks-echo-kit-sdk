@@ -16,8 +16,12 @@
   ],
   "author": "Alee",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sawera-mastoi/stacks-echo-kit-sdk.git"
+  },
   "dependencies": {
     "stacks-echo-kit": "^1.0.0",
-    "@earnwithalee/flowledger-sdk": "^1.0.0"
+    "@sawera-mastoi/flowledger-sdk": "file:./packages/flowledger-sdk"
   }
 }
